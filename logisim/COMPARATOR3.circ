@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.0.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.0.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Splitter">
+      <a name="facing" val="west"/>
+      <a name="fanout" val="3"/>
+      <a name="incoming" val="3"/>
+    </tool>
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+      <a name="width" val="3"/>
+    </tool>
+    <tool name="Clock">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="north"/>
+    </tool>
+    <tool name="Constant">
+      <a name="facing" val="north"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9"/>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <main name="comparator3"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Poke Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Wiring Tool"/>
+    <tool name="Text Tool"/>
+    <tool name="Image"/>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+    <sep/>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate">
+      <a name="inputs" val="3"/>
+    </tool>
+    <tool name="OR Gate"/>
+    <tool name="XOR Gate"/>
+    <tool name="NAND Gate"/>
+    <tool name="NOR Gate"/>
+    <sep/>
+    <tool name="D Flip-Flop"/>
+    <tool name="Register"/>
+  </toolbar>
+  <circuit name="comparator3">
+    <a name="appearance" val="custom"/>
+    <a name="circuit" val="comparator3"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <rect fill="none" height="60" stroke="#000000" width="81" x="50" y="51"/>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="91" y="69">comparator3</text>
+      <circ-anchor facing="east" x="130" y="80"/>
+      <circ-port dir="in" pin="260,230" x="50" y="60"/>
+      <circ-port dir="in" pin="260,390" x="50" y="100"/>
+      <circ-port dir="out" pin="1010,310" x="130" y="80"/>
+    </appear>
+    <comp lib="0" loc="(1010,310)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Result"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(260,230)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="A"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(260,230)" name="Splitter">
+      <a name="fanout" val="3"/>
+      <a name="incoming" val="3"/>
+    </comp>
+    <comp lib="0" loc="(260,390)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="B"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(260,390)" name="Splitter">
+      <a name="fanout" val="3"/>
+      <a name="incoming" val="3"/>
+    </comp>
+    <comp lib="1" loc="(630,170)" name="XOR Gate"/>
+    <comp lib="1" loc="(630,310)" name="XOR Gate"/>
+    <comp lib="1" loc="(630,440)" name="XOR Gate"/>
+    <comp lib="1" loc="(690,170)" name="NOT Gate"/>
+    <comp lib="1" loc="(690,310)" name="NOT Gate"/>
+    <comp lib="1" loc="(690,440)" name="NOT Gate"/>
+    <comp lib="1" loc="(950,310)" name="AND Gate">
+      <a name="inputs" val="3"/>
+    </comp>
+    <wire from="(280,150)" to="(280,200)"/>
+    <wire from="(280,150)" to="(570,150)"/>
+    <wire from="(280,210)" to="(330,210)"/>
+    <wire from="(280,220)" to="(350,220)"/>
+    <wire from="(280,360)" to="(300,360)"/>
+    <wire from="(280,370)" to="(330,370)"/>
+    <wire from="(280,380)" to="(330,380)"/>
+    <wire from="(300,190)" to="(300,360)"/>
+    <wire from="(300,190)" to="(570,190)"/>
+    <wire from="(330,210)" to="(330,290)"/>
+    <wire from="(330,290)" to="(570,290)"/>
+    <wire from="(330,330)" to="(330,370)"/>
+    <wire from="(330,330)" to="(570,330)"/>
+    <wire from="(330,380)" to="(330,460)"/>
+    <wire from="(330,460)" to="(570,460)"/>
+    <wire from="(350,220)" to="(350,420)"/>
+    <wire from="(350,420)" to="(570,420)"/>
+    <wire from="(630,170)" to="(660,170)"/>
+    <wire from="(630,310)" to="(660,310)"/>
+    <wire from="(630,440)" to="(660,440)"/>
+    <wire from="(690,170)" to="(780,170)"/>
+    <wire from="(690,310)" to="(900,310)"/>
+    <wire from="(690,440)" to="(780,440)"/>
+    <wire from="(780,170)" to="(780,290)"/>
+    <wire from="(780,290)" to="(900,290)"/>
+    <wire from="(780,330)" to="(780,440)"/>
+    <wire from="(780,330)" to="(900,330)"/>
+    <wire from="(950,310)" to="(1010,310)"/>
+  </circuit>
+</project>

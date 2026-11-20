@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.0.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.0.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Splitter">
+      <a name="facing" val="west"/>
+      <a name="fanout" val="3"/>
+      <a name="incoming" val="3"/>
+    </tool>
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+      <a name="width" val="5"/>
+    </tool>
+    <tool name="Clock">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="north"/>
+    </tool>
+    <tool name="Constant">
+      <a name="value" val="0x0"/>
+      <a name="width" val="32"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9"/>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <lib desc="file#COMPARATOR7.circ" name="13"/>
+  <main name="CONTROLUNIT"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Poke Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Wiring Tool"/>
+    <tool name="Text Tool"/>
+    <tool name="Image"/>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+    <sep/>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate"/>
+    <tool name="OR Gate">
+      <a name="inputs" val="3"/>
+    </tool>
+    <tool name="XOR Gate"/>
+    <tool name="NAND Gate"/>
+    <tool name="NOR Gate"/>
+    <sep/>
+    <tool name="D Flip-Flop"/>
+    <tool name="Register"/>
+  </toolbar>
+  <circuit name="CONTROLUNIT">
+    <a name="appearance" val="custom"/>
+    <a name="circuit" val="CONTROLUNIT"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <ellipse cx="195" cy="298" fill="none" rx="64" ry="120" stroke="#000000"/>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="190" y="276">Control</text>
+      <circ-anchor facing="east" x="250" y="240"/>
+      <circ-port dir="in" pin="250,210" x="130" y="300"/>
+      <circ-port dir="out" pin="1040,240" x="250" y="240"/>
+      <circ-port dir="out" pin="1040,370" x="250" y="260"/>
+      <circ-port dir="out" pin="1040,510" x="250" y="280"/>
+      <circ-port dir="out" pin="1040,640" x="250" y="300"/>
+      <circ-port dir="out" pin="1040,770" x="250" y="320"/>
+      <circ-port dir="out" pin="1070,1010" x="250" y="360"/>
+      <circ-port dir="out" pin="1070,870" x="250" y="340"/>
+    </appear>
+    <comp lib="0" loc="(1000,1030)" name="Constant">
+      <a name="value" val="0x0"/>
+    </comp>
+    <comp lib="0" loc="(1040,240)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="RegWrite"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(1040,370)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="MemWrite"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(1040,510)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="MemRead"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(1040,640)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="MemToReg"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(1040,770)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="ALUSrc"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(1070,1010)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="ImmSrc"/>
+      <a name="type" val="output"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(1070,1010)" name="Splitter">
+      <a name="facing" val="west"/>
+      <a name="fanout" val="3"/>
+      <a name="incoming" val="3"/>
+    </comp>
+    <comp lib="0" loc="(1070,870)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="ALUOp"/>
+      <a name="type" val="output"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(1070,870)" name="Splitter">
+      <a name="facing" val="west"/>
+    </comp>
+    <comp lib="0" loc="(250,210)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Opcode"/>
+      <a name="width" val="7"/>
+    </comp>
+    <comp lib="0" loc="(340,240)" name="Constant">
+      <a name="value" val="0x33"/>
+      <a name="width" val="7"/>
+    </comp>
+    <comp lib="0" loc="(340,410)" name="Constant">
+      <a name="value" val="0x13"/>
+      <a name="width" val="7"/>
+    </comp>
+    <comp lib="0" loc="(340,600)" name="Constant">
+      <a name="value" val="0x3"/>
+      <a name="width" val="7"/>
+    </comp>
+    <comp lib="0" loc="(350,800)" name="Constant">
+      <a name="value" val="0x23"/>
+      <a name="width" val="7"/>
+    </comp>
+    <comp lib="1" loc="(800,890)" name="OR Gate"/>
+    <comp lib="1" loc="(820,250)" name="OR Gate">
+      <a name="inputs" val="3"/>
+    </comp>
+    <comp lib="1" loc="(870,770)" name="OR Gate">
+      <a name="inputs" val="3"/>
+    </comp>
+    <comp lib="13" loc="(490,230)" name="COMPARE">
+      <a name="label" val="RType"/>
+    </comp>
+    <comp lib="13" loc="(490,400)" name="COMPARE">
+      <a name="label" val="IType"/>
+    </comp>
+    <comp lib="13" loc="(490,590)" name="COMPARE">
+      <a name="label" val="LW"/>
+    </comp>
+    <comp lib="13" loc="(500,790)" name="COMPARE">
+      <a name="label" val="SW"/>
+    </comp>
+    <wire from="(1000,1030)" to="(1050,1030)"/>
+    <wire from="(1050,1030)" to="(1050,1040)"/>
+    <wire from="(250,210)" to="(270,210)"/>
+    <wire from="(270,210)" to="(270,770)"/>
+    <wire from="(270,210)" to="(280,210)"/>
+    <wire from="(270,770)" to="(400,770)"/>
+    <wire from="(280,210)" to="(280,570)"/>
+    <wire from="(280,210)" to="(290,210)"/>
+    <wire from="(280,570)" to="(390,570)"/>
+    <wire from="(290,210)" to="(290,380)"/>
+    <wire from="(290,210)" to="(390,210)"/>
+    <wire from="(290,380)" to="(390,380)"/>
+    <wire from="(340,240)" to="(390,240)"/>
+    <wire from="(340,410)" to="(390,410)"/>
+    <wire from="(340,600)" to="(390,600)"/>
+    <wire from="(350,800)" to="(400,800)"/>
+    <wire from="(490,230)" to="(710,230)"/>
+    <wire from="(490,400)" to="(670,400)"/>
+    <wire from="(490,590)" to="(690,590)"/>
+    <wire from="(500,790)" to="(670,790)"/>
+    <wire from="(670,1020)" to="(1050,1020)"/>
+    <wire from="(670,250)" to="(670,400)"/>
+    <wire from="(670,250)" to="(720,250)"/>
+    <wire from="(670,400)" to="(670,750)"/>
+    <wire from="(670,750)" to="(820,750)"/>
+    <wire from="(670,790)" to="(670,1020)"/>
+    <wire from="(670,790)" to="(740,790)"/>
+    <wire from="(690,270)" to="(690,510)"/>
+    <wire from="(690,270)" to="(770,270)"/>
+    <wire from="(690,510)" to="(1040,510)"/>
+    <wire from="(690,510)" to="(690,590)"/>
+    <wire from="(690,590)" to="(690,640)"/>
+    <wire from="(690,640)" to="(1040,640)"/>
+    <wire from="(690,640)" to="(690,770)"/>
+    <wire from="(690,770)" to="(820,770)"/>
+    <wire from="(710,230)" to="(710,870)"/>
+    <wire from="(710,230)" to="(770,230)"/>
+    <wire from="(710,870)" to="(750,870)"/>
+    <wire from="(720,250)" to="(720,850)"/>
+    <wire from="(720,250)" to="(770,250)"/>
+    <wire from="(720,850)" to="(720,910)"/>
+    <wire from="(720,850)" to="(820,850)"/>
+    <wire from="(720,910)" to="(750,910)"/>
+    <wire from="(740,370)" to="(1040,370)"/>
+    <wire from="(740,370)" to="(740,790)"/>
+    <wire from="(740,790)" to="(820,790)"/>
+    <wire from="(800,890)" to="(1050,890)"/>
+    <wire from="(820,250)" to="(910,250)"/>
+    <wire from="(820,850)" to="(820,880)"/>
+    <wire from="(820,880)" to="(1050,880)"/>
+    <wire from="(870,770)" to="(1040,770)"/>
+    <wire from="(910,240)" to="(1040,240)"/>
+    <wire from="(910,240)" to="(910,250)"/>
+  </circuit>
+</project>
