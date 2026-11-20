@@ -37,7 +37,7 @@ I do plan on a creating a verilog implementation followed by a RTL simulation, s
 ## CPU Datapath
 ![CPU DataPath](docs/cpu_datapath.png)
 
-
+'''
 rv32i-single-cycle-cpu/
 ├── README.md
 ├── logisim/
@@ -54,3 +54,4 @@ rv32i-single-cycle-cpu/
 │   └── 
 └── tb/
     └── 
+'''
