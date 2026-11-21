@@ -8,11 +8,11 @@ module full_adder
         output_carryout
     );
 
-    input input_a;
-    input input_b;
-    input input_cin;
-    output output_result;
-    output output_carryout;
+    input wire input_a;
+    input wire input_b;
+    input wire input_cin;
+    output wire output_result;
+    output wire output_carryout;
 
     wire w_xor = input_a ^ input_b;
 
