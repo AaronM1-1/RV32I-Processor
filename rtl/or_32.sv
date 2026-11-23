@@ -1,0 +1,12 @@
+`timescale 1ns/1ps
+module or_32 (
+    input_a,
+    input_b,
+    output_result
+);
+
+input wire [31:0] input_a;
+input wire [31:0] input_b;
+output wire [31:0] output_result;
+
+

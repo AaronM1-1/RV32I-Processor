@@ -1,3 +1,0 @@
-Vripple_carry_adder_tb___024root__DepSet_h47a54cda__0__Slow.o: \
- Vripple_carry_adder_tb___024root__DepSet_h47a54cda__0__Slow.cpp \
- Vripple_carry_adder_tb__pch.h Vripple_carry_adder_tb___024root.h

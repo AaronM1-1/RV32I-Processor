@@ -1,3 +1,0 @@
-Vripple_carry_adder_tb___024root__DepSet_h47a54cda__0.o: \
- Vripple_carry_adder_tb___024root__DepSet_h47a54cda__0.cpp \
- Vripple_carry_adder_tb__pch.h Vripple_carry_adder_tb___024root.h
