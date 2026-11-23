@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 module and_32 (
     input_a,
     input_b,
