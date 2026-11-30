@@ -9,14 +9,14 @@ module comparator_7 (
     input wire [6:0] input_b;
     output wire output_result;
     
-    wire [6:0] w_result;
+    wire [6:0] w_xnor;
     genvar i;
     generate
-        for(i = 0; i < 7; i = i + 1) begin : xor_gen
-                assign w_result[i] = ~(input_a[i] ^ input_b[i]);
+        for(i = 0; i < 7; i = i + 1) begin : xnor_gen
+                assign w_xnor[i] = ~(input_a[i] ^ input_b[i]);
         end
     endgenerate
 
-    assign output_result = &w_result;
+    assign output_result = &w_xnor;
 
 endmodule
