@@ -1,11 +1,39 @@
 `timescale 1ns/1ps
 module rv32i_cpu (
     clk,
-    R
+    R,
+    output_program_counter,
+    output_alu_result,
+    output_regRead1,
+    output_regRead2,
+    output_control_signal,
+    output_imm_generator,
+    output_rom_result,
+    output_ram_result
 );
 
+    
     input wire clk;
     input wire R;
+
+    output [31:0] output_program_counter;
+    output [31:0] output_alu_result;
+    output [31:0] output_regRead1;
+    output [31:0] output_regRead2;
+    output [9:0] output_control_signal;
+    output [31:0] output_imm_generator;
+    output [31:0] output_rom_result;
+    output [31:0] output_ram_result; 
+
+    assign output_program_counter = w_PC;
+    assign output_alu_result = w_alu_result;
+    assign output_regRead1 = w_regResult_1;
+    assign output_regRead2 = w_regResult_2;
+    assign output_control_signal = w_control_signal;
+    assign output_imm_generator = w_immResult;
+    assign output_rom_result = w_instruction;
+    assign output_ram_result = ram_result;
+
 
     wire [31:0] w_PC;
     wire [31:0] w_PC_alu;
